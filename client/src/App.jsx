@@ -158,6 +158,7 @@ function HomePage({ stories, categoriesList }) {
   const featured = stories.find((story) => story.featured) || stories[0];
   const latest = stories.filter((story) => story._id !== featured?._id).slice(0, 3);
   const trending = stories.slice(3, 6);
+  const supporting = stories.filter((story) => story._id !== featured?._id).slice(0, 2);
   return <main>
     <section className="hero-section page-shell">
       <div className="hero-copy">
@@ -167,13 +168,19 @@ function HomePage({ stories, categoriesList }) {
         <Link to="/blog" className="button button-dark">Explore all stories <Icon name="arrow" size={16} /></Link>
         <div className="hero-aside"><span className="aside-line" />Thoughtful reads for curious minds.</div>
       </div>
-      {featured && <Link to={`/blog/${featured.slug}`} className="hero-feature">
-        <img src={featured.image || featured.featuredImage} alt="" />
-        <div className="hero-feature-overlay" />
-        <div className="feature-label"><span className="feature-pulse" /> EDITOR’S PICK</div>
-        <div className="hero-feature-copy"><div className="article-meta light-meta"><span>{featured.category}</span><span className="meta-dot" />{formatDate(featured.publishedAt)}</div><h2>{featured.title}</h2><span className="feature-read">Read the story <Icon name="arrow" size={15} /></span></div>
-        <span className="feature-index">01 <span>/ {String(stories.length).padStart(2, "0")}</span></span>
-      </Link>}
+      {featured && <div className="hero-feature-grid">
+        <Link to={`/blog/${featured.slug}`} className="hero-feature">
+          <img src={featured.image || featured.featuredImage} alt="" />
+          <div className="hero-feature-overlay" />
+          <div className="feature-label"><span className="feature-pulse" /> EDITOR’S PICK</div>
+          <div className="hero-feature-copy"><div className="article-meta light-meta"><span>{featured.category}</span><span className="meta-dot" />{formatDate(featured.publishedAt)}</div><h2>{featured.title}</h2><span className="feature-read">Read the story <Icon name="arrow" size={15} /></span></div>
+          <span className="feature-index">01 <span>/ {String(stories.length).padStart(2, "0")}</span></span>
+        </Link>
+        {supporting.length > 0 && <div className="hero-supporting">
+          <span className="eyebrow">MORE STORIES</span>
+          {supporting.map((story) => <ArticleCard key={story._id} article={story} compact />)}
+        </div>}
+      </div>}
     </section>
 
     <section className="category-band">
