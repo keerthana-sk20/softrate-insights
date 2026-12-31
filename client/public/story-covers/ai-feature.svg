@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" fill="none">
+  <defs>
+    <linearGradient id="background" x1="112" y1="66" x2="1091" y2="741" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#172A3C"/>
+      <stop offset=".58" stop-color="#284A53"/>
+      <stop offset="1" stop-color="#66877C"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(0 336 -336 0 740 356)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F3B87C" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#F3B87C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="core" x1="511" y1="249" x2="718" y2="516" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE7BC"/>
+      <stop offset=".5" stop-color="#F4B77B"/>
+      <stop offset="1" stop-color="#E77B5C"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x1="358" y1="261" x2="870" y2="523" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C8E6D8" stop-opacity=".14"/>
+      <stop offset=".5" stop-color="#FFF1DA" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#A7D3C4" stop-opacity=".12"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#background)" d="M0 0h1200v780H0z"/>
+  <path fill="url(#glow)" d="M0 0h1200v780H0z"/>
+  <circle cx="985" cy="155" r="172" fill="#F4C48D" fill-opacity=".09"/>
+  <circle cx="183" cy="688" r="226" fill="#A3D5C6" fill-opacity=".08"/>
+  <path d="M0 635c173-90 330-99 496-38 187 68 386 66 704-67v250H0V635Z" fill="#102231" fill-opacity=".42"/>
+  <path d="M320 391c73-119 171-178 294-178 113 0 199 49 267 153-71 121-167 181-291 181-113 0-201-52-270-156Z" fill="url(#ribbon)" stroke="#E8F0DE" stroke-opacity=".45" stroke-width="2"/>
+  <path d="M390 390c65-79 137-119 218-119 83 0 151 37 207 111-60 82-131 123-215 123-81 0-151-38-210-115Z" stroke="#EAF2E4" stroke-opacity=".48" stroke-width="2"/>
+  <path d="M471 389c42-46 88-69 139-69 54 0 99 23 137 69-40 48-86 73-139 73-52 0-98-24-137-73Z" fill="url(#core)" fill-opacity=".86"/>
+  <circle cx="609" cy="390" r="28" fill="#FFF2D7" fill-opacity=".82"/>
+  <circle cx="609" cy="390" r="12" fill="#E87558"/>
+  <path d="m401 366 69-29m-65 86 71-15m85-121 26 70m90-57-17 68m110 9 67-23m-68 78 71 15M468 479l-43 42m245-22 8 67m94-88 48 43" stroke="#F2D8B2" stroke-opacity=".78" stroke-width="2"/>
+  <circle cx="401" cy="366" r="7" fill="#F3B87C"/>
+  <circle cx="405" cy="423" r="6" fill="#B9DFD1"/>
+  <circle cx="560" cy="302" r="6" fill="#E6EEDB"/>
+  <circle cx="692" cy="313" r="7" fill="#F3B87C"/>
+  <circle cx="823" cy="367" r="6" fill="#B9DFD1"/>
+  <circle cx="825" cy="446" r="7" fill="#F3B87C"/>
+  <circle cx="713" cy="542" r="6" fill="#E6EEDB"/>
+  <circle cx="425" cy="521" r="6" fill="#E6EEDB"/>
+  <path d="M170 212h90m-45-45v90m784 242h75m-37-37v75" stroke="#EAF2E4" stroke-opacity=".38" stroke-width="2"/>
+  <circle cx="260" cy="212" r="4" fill="#F3B87C"/>
+  <circle cx="999" cy="499" r="4" fill="#F3B87C"/>
+</svg>

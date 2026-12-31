@@ -202,6 +202,7 @@ function BlogPage({ stories, categoriesList }) {
   const [params, setParams] = useSearchParams();
   const selectedCategory = params.get("category") || "All stories";
   const search = params.get("search") || "";
+  const featured = stories.find((story) => story.featured) || stories[0];
   const [visibleCount, setVisibleCount] = useState(6);
   const filtered = useMemo(() => stories.filter((story) => {
     const categoryMatch = selectedCategory === "All stories" || story.category === selectedCategory;
@@ -211,7 +212,19 @@ function BlogPage({ stories, categoriesList }) {
   }), [stories, selectedCategory, search]);
   useEffect(() => setVisibleCount(6), [selectedCategory, search]);
   return <main className="page-shell blog-page">
-    <div className="blog-intro"><span className="eyebrow">THE SOFTRATE JOURNAL</span><h1>Good ideas.<br /><em>Shared freely.</em></h1><p>Perspectives, practices, and a little curiosity from the people building what’s next.</p></div>
+    <section className="blog-intro-layout">
+      <div className="blog-intro"><span className="eyebrow">THE SOFTRATE JOURNAL</span><h1>Good ideas.<br /><em>Shared freely.</em></h1><p>Perspectives, practices, and a little curiosity from the people building what’s next.</p></div>
+      {featured && <Link className="blog-feature" to={`/blog/${featured.slug}`}>
+        <img src={featured.image || featured.featuredImage} alt="" />
+        <span className="blog-feature-overlay" />
+        <span className="blog-feature-content">
+          <span className="blog-feature-label">EDITOR’S PICK</span>
+          <span className="article-meta light-meta"><span>{featured.category}</span><span className="meta-dot" />{formatDate(featured.publishedAt)}</span>
+          <span className="blog-feature-title">{featured.title}</span>
+          <span className="feature-read">Read the story <Icon name="arrow" size={15} /></span>
+        </span>
+      </Link>}
+    </section>
     <div className="blog-controls">
       <div className="filter-tabs" aria-label="Filter by category">
         {["All stories", ...categoriesList].map((category) => <button key={category} className={selectedCategory === category ? "filter-active" : ""} onClick={() => setParams(category === "All stories" ? {} : { category, ...(search ? { search } : {}) })}>{category}</button>)}
