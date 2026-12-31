@@ -19,7 +19,7 @@ export const demoArticles = [
     author: "Softrate Editorial",
     category: "Artificial Intelligence & Machine Learning",
     tags: ["AI", "Responsible technology", "Innovation"],
-    image: "/story-covers/ai-feature.svg",
+    image: "https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=1200",
     publishedAt: "2025-03-18T10:00:00.000Z",
     featured: true,
     readTime: 5
