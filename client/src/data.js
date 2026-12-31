@@ -19,7 +19,7 @@ export const demoArticles = [
     author: "Softrate Editorial",
     category: "Artificial Intelligence & Machine Learning",
     tags: ["AI", "Responsible technology", "Innovation"],
-    image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1400&q=85",
+    image: "/story-covers/ai.svg",
     publishedAt: "2025-03-18T10:00:00.000Z",
     featured: true,
     readTime: 5
@@ -47,7 +47,7 @@ Good data work is not a one-off migration. Clear definitions and ownership make 
     author: "Softrate Editorial",
     category: "Industry Insights",
     tags: ["Data", "Operations", "Quality"],
-    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=85",
+    image: "/story-covers/industry.svg",
     publishedAt: "2026-12-24T10:00:00.000Z",
     featured: false,
     readTime: 2
@@ -73,7 +73,7 @@ Review the largest cost drivers regularly with engineering and product partners.
     author: "Softrate Editorial",
     category: "Cloud Computing",
     tags: ["Cloud", "FinOps", "Product"],
-    image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=85",
+    image: "/story-covers/cloud.svg",
     publishedAt: "2026-12-17T10:00:00.000Z",
     featured: false,
     readTime: 2
@@ -99,7 +99,7 @@ Clear digital services reduce unnecessary effort. Regularly checking the experie
     author: "Softrate Editorial",
     category: "Web and Mobile App Development",
     tags: ["UX", "Navigation", "Digital services"],
-    image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=85",
+    image: "/story-covers/mobile.svg",
     publishedAt: "2026-12-10T10:00:00.000Z",
     featured: false,
     readTime: 2
@@ -113,7 +113,7 @@ Clear digital services reduce unnecessary effort. Regularly checking the experie
     author: "Nina Patel",
     category: "Software Development",
     tags: ["Engineering", "Architecture"],
-    image: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=85",
+    image: "/story-covers/software.svg",
     publishedAt: "2025-03-12T10:00:00.000Z",
     featured: false,
     readTime: 4
@@ -127,7 +127,7 @@ Clear digital services reduce unnecessary effort. Regularly checking the experie
     author: "Arjun Mehta",
     category: "Web and Mobile App Development",
     tags: ["Mobile", "Product design"],
-    image: "https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=1200&q=85",
+    image: "/story-covers/mobile.svg",
     publishedAt: "2025-03-05T10:00:00.000Z",
     featured: false,
     readTime: 3
@@ -141,7 +141,7 @@ Clear digital services reduce unnecessary effort. Regularly checking the experie
     author: "Softrate Security Team",
     category: "Cybersecurity",
     tags: ["Security", "Best practices"],
-    image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=85",
+    image: "/story-covers/cybersecurity.svg",
     publishedAt: "2025-02-26T10:00:00.000Z",
     featured: false,
     readTime: 4
@@ -155,7 +155,7 @@ Clear digital services reduce unnecessary effort. Regularly checking the experie
     author: "Daniel Chen",
     category: "Cloud Computing",
     tags: ["Cloud", "Strategy"],
-    image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=85",
+    image: "/story-covers/cloud.svg",
     publishedAt: "2025-02-19T10:00:00.000Z",
     featured: false,
     readTime: 4
@@ -169,7 +169,7 @@ Clear digital services reduce unnecessary effort. Regularly checking the experie
     author: "Maya Reddy",
     category: "Technology & Innovation",
     tags: ["Innovation", "Culture"],
-    image: "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1200&q=85",
+    image: "/story-covers/innovation.svg",
     publishedAt: "2025-02-11T10:00:00.000Z",
     featured: false,
     readTime: 3
@@ -183,7 +183,7 @@ Clear digital services reduce unnecessary effort. Regularly checking the experie
     author: "Softrate Research",
     category: "Industry Insights",
     tags: ["Leadership", "Trends"],
-    image: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=85",
+    image: "/story-covers/industry.svg",
     publishedAt: "2025-02-03T10:00:00.000Z",
     featured: false,
     readTime: 4
@@ -213,7 +213,7 @@ Useful AI is rarely a one-time installation. It is a product choice that should 
     author: "Softrate Editorial",
     category: "Artificial Intelligence & Machine Learning",
     tags: ["AI", "Workflow", "Responsible technology"],
-    image: "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=85",
+    image: "/story-covers/ai.svg",
     publishedAt: "2026-11-18T10:00:00.000Z",
     featured: false,
     readTime: 3
@@ -243,7 +243,7 @@ Small, understandable releases create a steady learning loop: prepare carefully,
     author: "Softrate Editorial",
     category: "Software Development",
     tags: ["Engineering", "Releases", "Reliability"],
-    image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=85",
+    image: "/story-covers/software.svg",
     publishedAt: "2026-11-11T10:00:00.000Z",
     featured: false,
     readTime: 3
@@ -273,7 +273,7 @@ Inclusive design is not a separate feature for a small group. It is a way to mak
     author: "Softrate Editorial",
     category: "Web and Mobile App Development",
     tags: ["Accessibility", "Product design", "Inclusive design"],
-    image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=85",
+    image: "/story-covers/mobile.svg",
     publishedAt: "2026-11-04T10:00:00.000Z",
     featured: false,
     readTime: 3

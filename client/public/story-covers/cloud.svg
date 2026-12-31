@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="116" y1="64" x2="1067" y2="746" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#16334D"/>
+      <stop offset="1" stop-color="#5B8C99"/>
+    </linearGradient>
+    <linearGradient id="cloud" x1="386" y1="260" x2="814" y2="530" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FBF5E9"/>
+      <stop offset="1" stop-color="#C9E2DD"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v780H0z"/>
+  <circle cx="920" cy="126" r="126" fill="#F5B977" fill-opacity=".8"/>
+  <path d="M0 560c182-70 331-82 490-20 177 69 408 76 710-52v292H0V560Z" fill="#14263A" fill-opacity=".44"/>
+  <path d="M343 472c-65 0-117-48-117-108 0-58 48-105 111-108 28-83 111-142 211-142 115 0 210 79 228 181 72 5 129 59 129 126 0 71-63 129-141 129H343v-78Z" fill="url(#cloud)"/>
+  <path d="M444 420h315M466 458h270M502 496h197" stroke="#6D9298" stroke-opacity=".62" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="406" cy="420" r="13" fill="#F07855"/>
+  <circle cx="775" cy="458" r="13" fill="#F07855"/>
+  <path d="M590 542v96m-66-1h132" stroke="#E8F0E7" stroke-width="8" stroke-linecap="round"/>
+  <path d="M524 621h132l29 53H495l29-53Z" fill="#F4B477"/>
+  <circle cx="590" cy="574" r="7" fill="#F07855"/>
+  <circle cx="590" cy="600" r="7" fill="#F07855"/>
+</svg>
