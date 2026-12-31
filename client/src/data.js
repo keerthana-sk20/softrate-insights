@@ -25,6 +25,86 @@ export const demoArticles = [
     readTime: 5
   },
   {
+    _id: "demo-11",
+    slug: "good-data-starts-with-clear-ownership",
+    title: "Good data starts with clear ownership",
+    excerpt: "Reliable data is a team habit: people need shared definitions, clear responsibility, and a simple way to fix what goes wrong.",
+    content: `## Agree on what the data means
+
+Two teams can use the same word to describe different things. Before building reports or automations, write down the important terms in language the people doing the work understand. A shared definition prevents quiet mismatches from turning into confusing decisions.
+
+## Give quality a clear owner
+
+Data quality improves when someone is responsible for a specific source and knows how to correct it. That does not mean one person must do all the work. It means teams know who can answer questions, where issues should be reported, and how a correction reaches the systems that use the data.
+
+Start with the problems people actually encounter: missing fields, stale records, duplicates, or unclear formats. Small checks near the point where information is entered can prevent repeated cleanup downstream.
+
+## Make improvements visible
+
+Track a few measures that show whether the data is becoming more useful, such as completeness or how long corrections take. Review them with the people who rely on the information and adjust the process when the measures stop reflecting real needs.
+
+Good data work is not a one-off migration. Clear definitions and ownership make it easier for everyone to trust the information and improve it as the business changes.`,
+    author: "Softrate Editorial",
+    category: "Industry Insights",
+    tags: ["Data", "Operations", "Quality"],
+    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=85",
+    publishedAt: "2026-12-24T10:00:00.000Z",
+    featured: false,
+    readTime: 2
+  },
+  {
+    _id: "demo-12",
+    slug: "cloud-costs-are-product-decisions",
+    title: "Cloud costs are product decisions",
+    excerpt: "A useful cloud budget connects infrastructure choices to customer needs, reliability goals, and the way a product is growing.",
+    content: `## Start with the outcome
+
+Cloud spending is easier to understand when it is connected to a service, feature, or team outcome. A monthly total can show that costs changed, but it rarely explains why. Give teams enough visibility to see which workloads drive spending and what value those workloads support.
+
+## Look for changes, not just totals
+
+Compare usage over time and investigate meaningful shifts. A new customer launch, a traffic spike, or a longer data-retention period may explain a higher bill. When costs rise without a clear product reason, review resource sizing, idle environments, and repeated work that could be reduced.
+
+## Keep reliability in the conversation
+
+The cheapest configuration is not always the right one. Decisions about backups, capacity, and redundancy should reflect the service people depend on and the recovery time the business needs. Make those trade-offs explicit so teams can discuss cost and resilience together.
+
+Review the largest cost drivers regularly with engineering and product partners. Small adjustments, guided by real usage and clear priorities, are more sustainable than an emergency cost-cutting exercise.`,
+    author: "Softrate Editorial",
+    category: "Cloud Computing",
+    tags: ["Cloud", "FinOps", "Product"],
+    image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=85",
+    publishedAt: "2026-12-17T10:00:00.000Z",
+    featured: false,
+    readTime: 2
+  },
+  {
+    _id: "demo-13",
+    slug: "make-digital-services-easier-to-find",
+    title: "Make digital services easier to find",
+    excerpt: "Clear navigation and useful search help people reach the answer they came for without learning how an organization is structured.",
+    content: `## Organize around people's questions
+
+Navigation often reflects internal teams or systems, while visitors arrive with a task in mind. Listen to the words people use and group information around those needs. A short label that makes sense to a first-time visitor is usually more helpful than an internal department name.
+
+## Make search a helpful path
+
+Search should guide people when they do not know where to begin. Support common terms and synonyms, show useful results first, and provide a clear next step when there is no exact match. Reviewing unsuccessful searches can uncover missing content and confusing labels.
+
+## Check the experience in context
+
+Ask someone unfamiliar with the service to complete a real task on both a phone and a desktop. Notice where they pause, what they try to click, and which words they misunderstand. Those observations are often more actionable than a debate about navigation labels in a meeting.
+
+Clear digital services reduce unnecessary effort. Regularly checking the experience against real tasks helps keep it understandable as new pages and features are added.`,
+    author: "Softrate Editorial",
+    category: "Web and Mobile App Development",
+    tags: ["UX", "Navigation", "Digital services"],
+    image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=85",
+    publishedAt: "2026-12-10T10:00:00.000Z",
+    featured: false,
+    readTime: 2
+  },
+  {
     _id: "demo-2",
     slug: "the-craft-of-software-that-scales",
     title: "The craft of building software that scales",
